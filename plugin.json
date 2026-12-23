@@ -1,0 +1,16 @@
+{
+  "id": "noms_propres",
+  "name": "Noms propres",
+  "author": "Thomas Bouret",
+  "description": "Retire _automatic, _instant et les _ des noms de playlists dans Navidrome.",
+  "requirements": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "min_core_version": "3.6.1",
+      "changelog": "Première version.",
+      "sourceUrl": "https://raw.githubusercontent.com/satt105/audiomuse-playlist/main/noms_propres-1.0.0.zip",
+      "checksum": "0603fae5a01dd4e5bb82dcc36952ddc6"
+    }
+  ]
+}
